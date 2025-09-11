@@ -8,8 +8,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     $subject = "New Contact Form Submission from $name";
     $body = "Name: $name\nEmail: $from\nService: $service\n\nMessage:\n$message";
-    $headers = "From: $from";
-
+    //$headers = "From: $from";
+    $headers = "From: help@bahasbooks.com\r\n";
     // Try sending
     if (mail($to, $subject, $body, $headers)) {
         // Auto-reply to user
